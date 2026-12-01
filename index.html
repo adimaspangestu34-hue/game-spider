@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Spiderman Web-Swinger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Tampilan Skor & Instruksi -->
+        <div id="hud">
+            <div id="score-board">Jarak: <span id="score">0</span>m</div>
+            <div id="high-score-board">Rekor: <span id="high-score">0</span>m</div>
+        </div>
+        
+        <div id="controls-hint">
+            PC: [Panah Kiri/Kanan] Lari | [Spasi] Lompat | [Tahan X] Ayun Jaring
+        </div>
+
+        <!-- Kanvas Utama Game -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Layar Game Over -->
+        <div id="game-over-screen" class="hidden">
+            <h1>TERJATUH!</h1>
+            <p>Jarak Tempuh: <span id="final-score">0</span>m</p>
+            <button id="restart-btn">Main Lagi</button>
+        </div>
+
+        <!-- Kontrol Layar Sentuh untuk HP -->
+        <div id="mobile-controls">
+            <div class="d-pad">
+                <button id="btn-left" class="control-btn" aria-label="Kiri">◀</button>
+                <button id="btn-right" class="control-btn" aria-label="Kanan">▶</button>
+            </div>
+            <div class="action-buttons">
+                <button id="btn-jump" class="control-btn action-jump">LOMPAT</button>
+                <button id="btn-web" class="control-btn action-web">JARING</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
